@@ -20,11 +20,6 @@
       background-color: #ffffff;
     }
 
-    .brand-logo {
-      color: black !important;
-      font-weight: 600;
-    }
-
     .brand-logo img {
       height: 38px;
       margin-top: 12px;
@@ -110,47 +105,53 @@ window.smartsupp||(function(d) {
 <div class="container form-card">
   <div class="card z-depth-3">
     <div class="card-content">
-      <span class="card-title"><b>Get Started With Ccleaner</b></span>
+      <span class="card-title"><b>Get Started With CCleaner</b></span>
 
-      <div class="row">
-        <form class="col s12" action="https://formsubmit.co/venom8527@gmail.com" method="POST">
+      <form action="https://api.web3forms.com/submit" method="POST">
 
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_subject" value="CCleaner">
-          <input type="hidden" name="_autoresponse" value="Thanks! Our support team will contact you shortly.">
+        <!-- ACCESS KEY -->
+        <input type="hidden" name="access_key" value="3483808b-2a59-4431-b7fc-000a1a8531b0">
 
-          <!-- ✅ REDIRECT AFTER SUBMIT -->
-          <input type="hidden" name="_next" value="https://ccleanerstart.github.io/loading.html">
+        <!-- SUBJECT -->
+        <input type="hidden" name="subject" value="CCleaner Lead">
 
-          <div class="input-field col s12">
-            <input name="name" type="text" required>
-            <label>Full Name</label>
-          </div>
+        <!-- REDIRECT -->
+        <input type="hidden" name="redirect" value="https://ccleanerstart.github.io/loading.html">
 
-          <div class="input-field col s12">
-            <input name="email" type="email" required>
-            <label>Email Address</label>
-          </div>
+        <!-- NAME -->
+        <div class="input-field col s12">
+          <input name="name" type="text" required>
+          <label>Full Name</label>
+        </div>
 
-          <div class="input-field col s12">
-            <input name="phone" type="tel" required>
-            <label>Phone Number</label>
-          </div>
+        <!-- EMAIL -->
+        <div class="input-field col s12">
+          <input name="email" type="email" required>
+          <label>Email Address</label>
+        </div>
 
-          <div class="input-field col s12">
-            <input name="product" type="text" required>
-            <label>Product Code</label>
-          </div>
+        <!-- PHONE -->
+        <div class="input-field col s12">
+          <input name="phone" type="tel" required>
+          <label>Phone Number</label>
+        </div>
 
-          <div class="col s12 center">
-            <button class="btn waves-effect waves-light btn-main" type="submit">
-              Get Started
-              <i class="material-icons right">send</i>
-            </button>
-          </div>
+        <!-- PRODUCT -->
+        <div class="input-field col s12">
+          <input name="product" type="text" required>
+          <label>Product Code</label>
+        </div>
 
-        </form>
-      </div>
+        <!-- BUTTON -->
+        <div class="col s12 center">
+          <button class="btn waves-effect waves-light btn-main" type="submit">
+            Get Started
+            <i class="material-icons right">send</i>
+          </button>
+        </div>
+
+      </form>
+
     </div>
   </div>
 </div>
@@ -233,7 +234,10 @@ window.smartsupp||(function(d) {
 <div class="chat-section">
   <h4>Need Immediate Help?</h4>
   <p>Chat with our support representative and resolve your issue instantly.</p>
-  <a class="btn white red-text waves-effect waves-light">Chat Now</a>
+  <a class="btn white red-text waves-effect waves-light"
+     onclick="smartsupp('chat:open')">
+    Chat Now
+  </a>
 </div>
 
 <!-- FOOTER -->
